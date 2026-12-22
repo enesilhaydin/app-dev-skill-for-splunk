@@ -1,0 +1,56 @@
+App Development Skill for Splunk
+Copyright 2026 Enes Aydın
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project is independent. It is not affiliated with, sponsored by or
+endorsed by Splunk LLC or Cisco Systems, Inc.
+
+------------------------------------------------------------------------
+Material adapted from other works
+------------------------------------------------------------------------
+
+Splunk agent skills
+  https://github.com/splunk/splunk-agent-skills (commit 0b73ff9)
+  Licensed under the Apache License, Version 2.0.
+
+  - app-dev-for-splunk/references/setup-pages.md: the setup page JavaScript is
+    adapted from skills/splunk-setup-page-builder/references/setup-page.js.
+    Changes: identifiers renamed to this project's example app, an
+    existence check added before each write, comments rewritten.
+  - Statements tagged `upstream-...` or `...-upstream` in the reference
+    files restate, in this project's own words, observations published in
+    skills/splunk-app-builder and in the sibling skills named in
+    app-dev-for-splunk/references/sources.md section 4. A few short
+    command and code snippets in debugging.md, search-commands.md and
+    ai-and-mcp.md follow the upstream examples.
+
+Splunk SDK for Python, UCC framework
+  https://github.com/splunk/splunk-sdk-python
+  https://github.com/splunk/addonfactory-ucc-generator
+  Licensed under the Apache License, Version 2.0.
+
+  - Short usage examples in ai-and-mcp.md, search-commands.md and
+    ucc-framework.md follow the examples in those projects' documentation.
+
+No text from Splunk's documentation is redistributed here. The reference
+files state the rules in this project's own words and cite their sources by
+URL; app-dev-for-splunk/references/sources.md lists them and
+app-dev-for-splunk/references/sources-consulted.tsv is the bibliography.
+What appears verbatim is what has to: names of settings, files, commands
+and checks, the syntax of configuration files, and messages that Splunk
+software prints. app-dev-for-splunk/references/appinspect-checks.snapshot.txt
+holds the names of the AppInspect checks, and scripts/lint_app.py holds
+lists of names (Splunk's bundled apps, standard configuration files, Python
+module file names that AppInspect rejects); these are facts about the
+products, listed so that an app can be checked against them.
+
+------------------------------------------------------------------------
+Trademarks
+------------------------------------------------------------------------
+
+Splunk, Splunk>, and Turn Data Into Doing are trademarks or registered
+trademarks of Splunk LLC in the United States and other countries. All
+other brand names, product names, or trademarks belong to their respective
+owners. They are used here only to identify the products this project is
+for.

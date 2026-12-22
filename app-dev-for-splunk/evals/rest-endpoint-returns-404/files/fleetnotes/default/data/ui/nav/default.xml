@@ -1,0 +1,4 @@
+<nav search_view="search">
+  <view name="fleetnotes_notes" default="true" />
+  <view name="search" />
+</nav>

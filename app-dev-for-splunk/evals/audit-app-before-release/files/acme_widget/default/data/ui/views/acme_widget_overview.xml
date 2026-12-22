@@ -1,0 +1,17 @@
+<dashboard version="1.1" theme="light">
+  <label>Acme Widget Overview</label>
+  <description>Starting point. Replace with real panels.</description>
+  <row>
+    <panel>
+      <title>Events over time</title>
+      <chart>
+        <search>
+          <query>`acme_widget_index` | timechart count</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="charting.chart">column</option>
+      </chart>
+    </panel>
+  </row>
+</dashboard>

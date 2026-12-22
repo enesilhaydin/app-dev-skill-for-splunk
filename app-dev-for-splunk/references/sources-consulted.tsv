@@ -1,0 +1,392 @@
+url	topic	read
+https://advisory.splunk.com/advisories	general	yes
+https://advisory.splunk.com/advisories/SVD-2022-0604	security	yes
+https://advisory.splunk.com/advisories/SVD-2023-0209	security	yes
+https://advisory.splunk.com/advisories/SVD-2023-0213	security	yes
+https://advisory.splunk.com/advisories/SVD-2023-0608	security	yes
+https://advisory.splunk.com/advisories/SVD-2023-0610	security	yes
+https://advisory.splunk.com/advisories/SVD-2024-0110	security	yes
+https://advisory.splunk.com/advisories/SVD-2024-0111	security	yes
+https://advisory.splunk.com/advisories/SVD-2024-0703	security	yes
+https://advisory.splunk.com/advisories/SVD-2024-0705	security	yes
+https://advisory.splunk.com/advisories/SVD-2024-1205	security	yes
+https://advisory.splunk.com/advisories/SVD-2025-0301	security	yes
+https://advisory.splunk.com/advisories/SVD-2025-0302	security	yes
+https://advisory.splunk.com/advisories/SVD-2025-0307	security	yes
+https://advisory.splunk.com/advisories/SVD-2025-1105	security	yes
+https://advisory.splunk.com/advisories/SVD-2025-1210	security	yes
+https://advisory.splunk.com/advisories/SVD-2026-0403	security	yes
+https://advisory.splunk.com/advisories/SVD-2026-0407	security	yes
+https://advisory.splunk.com/advisories/SVD-2026-0614	security	yes
+https://advisory.splunk.com/advisories/SVD-2026-0703	security	yes
+https://advisory.splunk.com/advisories/SVD-2026-0808	security	yes
+https://blog.scrt.ch/2023/01/03/getting-started-with-splunkui	ui-and-knowledge	yes
+https://book.hacktricks.xyz/linux-hardening/privilege-escalation/splunk-lpe-and-persistence	security	no: not found
+https://community.splunk.com/t5/Dashboards-Visualizations/documentation-of-token-filter-like-quot-s-quot-Simple-XML/m-p/179138	security	no: access refused
+https://community.splunk.com/t5/Splunk-Search/How-to-prevent-injection-from-field-in-a-dashboard/td-p/321592	security	no: access refused
+https://dev.splunk.com/enterprise/docs/createspl2apps	platform	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/developapps	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/addsupport	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/addsupport/addappsupportability	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/addsupport/logging	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/addsupport/logging/logginexamples	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/addsupport/logging/loggingbestpractices	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/addsupport/logging/loggingsplunkextensions	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/createapps	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/createapps/addnavsplunkapp	ui-and-knowledge	yes
+https://dev.splunk.com/enterprise/docs/developapps/createapps/appanatomy	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/createapps/buildapps	ui-and-knowledge	yes
+https://dev.splunk.com/enterprise/docs/developapps/createapps/createapp	extension-points	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/developapps/createspl2apps	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/createspl2apps/configurespl2	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/createspl2apps/createspl2appsteps	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/createspl2apps/packagespl2app	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/extensionpoints	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/kvstore/usingconfigurationfiles	extension-points	no: page needs JavaScript
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/assetcaching	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/customconfigfiles	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/custominputs	extension-points	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/fileprecedence	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/kvstore	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/kvstore/migrateyourappfromusingcsv	extension-points	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/kvstore/usetherestapitomanagekv	extension-points	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/managebulletins	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/secretstorage	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/secretstorage/secretstoragepython	security	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/secretstorage/secretstoragerbac	security	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/secretstorage/secretstoragerest	security	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/setpermissionsforobjects	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/setuppage	verification	yes
+https://dev.splunk.com/enterprise/docs/developapps/manageknowledge/setuppage/setuppagegeneral	verification	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/developapps/python-compatibility	extension-points	yes
+https://dev.splunk.com/enterprise/docs/developapps/python-compatibility/specify-python-compatibility	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/python-compatibility/update-python-configuration-migration-script	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate/appinspect	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate/appinspect/appinspectcliref	ucc-and-testing	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate/appinspect/createaicustchecks	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate/appinspect/useappinspectapi	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate/appinspect/useappinspectcli	ucc-and-testing	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate/appinspect/useappinspectclitool	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/testvalidate/securitybestpractices	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata/simplexmlextensions/basicdashboard	ui-and-knowledge	yes
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata/splunkui	ui-and-knowledge	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata/updatejquery	security	yes
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata/usesplunkjsstack	platform	yes
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata/usewebframework	ui-and-knowledge	yes
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata/usewebframework/modifydashboards	ui-and-knowledge	yes
+https://dev.splunk.com/enterprise/docs/developapps/visualizedata/usingtokens	security	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/devtools	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customalertactions	extension-points	yes
+https://dev.splunk.com/enterprise/docs/devtools/customalertactions/configappcaa	extension-points	yes
+https://dev.splunk.com/enterprise/docs/devtools/customalertactions/createcaa	extension-points	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/devtools/customalertactions/createuicaa	extension-points	yes
+https://dev.splunk.com/enterprise/docs/devtools/customalertactions/writescriptcaa	extension-points	yes
+https://dev.splunk.com/enterprise/docs/devtools/customrestendpoints	extension-points	yes
+https://dev.splunk.com/enterprise/docs/devtools/customrestendpoints/customresteai	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customrestendpoints/customrestmanageaccess	extension-points	yes
+https://dev.splunk.com/enterprise/docs/devtools/customrestendpoints/customrestscript	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customsearchcommands	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customsearchcommands/createcustomsearchcmd	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customsearchcommands/manageaccesstocustom	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customsearchcommands/packageanddeploycustom	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customsearchcommands/pythonclassescustom	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customsearchcommands/securityresponsibilities	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/customworkflowactions	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/enterprisesecurity/adaptiveresponseframework	extension-points	yes
+https://dev.splunk.com/enterprise/docs/devtools/externallookups	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/python/sdk-python	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/python/sdk-python/howtousesplunkpython/howtousekvstorepy	extension-points	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/devtools/python/sdk-python/pythoneol	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/python/sdk-python/troubleshootingpython	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/splunkmcp	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/splunkmcp/addmcptoapps	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/splunkmcp/mcpconfig	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/splunkmcp/mcprequirements	platform	yes
+https://dev.splunk.com/enterprise/docs/devtools/universal-configuration-console	platform	yes
+https://dev.splunk.com/enterprise/docs/lifecycle	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps/cloudready	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps/gatherreqs	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps/splunk-add-on-gold-standard	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps/splunk-add-on-gold-standard/add-on-foundations	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps/splunk-add-on-gold-standard/add-on-pillars	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps/splunk-add-on-gold-standard/add-on-self-assessment	platform	yes
+https://dev.splunk.com/enterprise/docs/planapps/understanddata	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/cloudvetting	general	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/deploymentarchitecture	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/manageprivatecloud	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/manifest	ucc-and-testing	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/releaseapps/packageapps	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/packageapps/packagingtoolkit	ucc-and-testing	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/packagingtoolkit/pkgtoolkitref/packagingtoolkitcli	extension-points	no: page needs JavaScript
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase	ucc-and-testing	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/app-tiering	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/approvalcriteria	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/manage-splunkbase-apps	ucc-and-testing	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/namingguidelines	ucc-and-testing	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/optionsforsubmittingcontent	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/platform-version-compatibility-inheritance	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/splunkbaserequirements	ucc-and-testing	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/submit-splunkbase-apps	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/submitapp	ucc-and-testing	no: moved, lands on a start page
+https://dev.splunk.com/enterprise/docs/releaseapps/splunkbase/use-splunkbase-api	ucc-and-testing	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/upgradereadiness	platform	yes
+https://dev.splunk.com/enterprise/docs/releaseapps/ura-deprecation	platform	yes
+https://dev.splunk.com/enterprise/docs/relnotes/relnotes-appinspectcli/known	platform	yes
+https://dev.splunk.com/enterprise/docs/relnotes/relnotes-appinspectcli/trusted-libraries	platform	yes
+https://dev.splunk.com/enterprise/docs/relnotes/relnotes-appinspectcli/whatsnew	platform	yes
+https://dev.splunk.com/enterprise/docs/relnotes/relnotes-pythonsdk	platform	yes
+https://dev.splunk.com/enterprise/docs/testappsscde	platform	yes
+https://dev.splunk.com/enterprise/docs/whatsnew	platform	yes
+https://dev.splunk.com/enterprise/reference/appinspect/appinspectapiepref	ucc-and-testing	yes
+https://dev.splunk.com/enterprise/reference/appinspect/appinspectcheck	extension-points	yes
+https://dev.splunk.com/enterprise/reference/appinspect/appinspectcliref	platform	yes
+https://dev.splunk.com/enterprise/reference/appinspect/appinspecttagreference	platform	yes
+https://dev.splunk.com/enterprise/reference/dashboardnav	platform	yes
+https://dev.splunk.com/enterprise/reference/packagingtoolkit	extension-points	yes
+https://dev.splunk.com/enterprise/reference/packagingtoolkit/packagingtoolkitcli	extension-points	yes
+https://dev.splunk.com/enterprise/reference/packagingtoolkit/pkgtoolkitappmanifest	extension-points	yes
+https://dev.splunk.com/enterprise/reference/splunkbase	platform	yes
+https://dev.splunk.com/enterprise/reference/splunkbase/splunkbase-mcp	platform	yes
+https://dev.splunk.com/view/SP-CAAAEP9	ui-and-knowledge	no: page needs JavaScript
+https://docs.splunk.com/Documentation/AddOns/latest/Overview/Sourcetypes	ucc-and-testing	no: moved, lands on a start page
+https://docs.splunk.com/Documentation/AddOns/latest/Overview/Wheretoinstall	ucc-and-testing	no: moved, lands on a start page
+https://docs.splunk.com/Documentation/Splunk/9.2.2/Admin/Configurationparametersandthedatapipeline	ucc-and-testing	no: moved, lands on a start page
+https://docs.splunk.com/Documentation/Splunk/9.3.3/Admin/ConfigureDashboardsTrustedDomainsList	security	no: moved, lands on a start page
+https://docs.splunk.com/Documentation/Splunk/latest/Admin/Passwords	security	no: moved, lands on a start page
+https://docs.splunk.com/Documentation/Splunk/latest/Admin/Web-featuresconf	security	no: moved, lands on a start page
+https://docs.splunk.com/Documentation/Splunk/latest/Troubleshooting/WhatSplunklogsaboutitself	extension-points	no: moved, lands on a start page
+https://docs.splunk.com/Documentation/Splunk/latest/Viz/DashboardjQuery	ui-and-knowledge	no: moved, lands on a start page
+https://github.com/FDlucifer/SplunkWhisperer2	security	yes
+https://github.com/splunk/dashboard-interactivity-modal/blob/main/tutorial.md	ui-and-knowledge	yes
+https://help.splunk.com/?resourceId=SplunkCloud_Admin_PrivateApps	ui-and-knowledge	yes
+https://help.splunk.com/en/data-management/common-information-model/8.6/using-the-common-information-model/use-the-cim-to-normalize-data-at-search-time	ucc-and-testing	yes
+https://help.splunk.com/en/data-management/common-information-model/8.6/using-the-common-information-model/use-the-cim-to-validate-your-data	ucc-and-testing	yes
+https://help.splunk.com/en/data-management/common-information-model/8.7/using-the-common-information-model/use-the-common-action-model-to-build-custom-alert-actions	extension-points	yes
+https://help.splunk.com/en/data-management/integrate-data-with-add-ons/splunk-supported-add-ons/about-the-splunk-supported-add-ons/installing-splunk-add-ons/install-an-add-on-in-splunk-cloud-platform	extension-points	yes
+https://help.splunk.com/en/data-management/splunk-enterprise-admin-manual/10.4/administer-splunk-enterprise-with-configuration-files/configuration-parameters-and-the-data-pipeline	ucc-and-testing	yes
+https://help.splunk.com/en/data-management/splunk-enterprise-admin-manual/10.4/administer-splunk-enterprise-with-splunk-web/configure-dashboards-trusted-domains-list	security	yes
+https://help.splunk.com/en/data-management/splunk-enterprise-admin-manual/9.4/administer-the-app-key-value-store/about-the-app-key-value-store	extension-points	yes
+https://help.splunk.com/en/data-management/splunk-enterprise-admin-manual/9.4/administer-the-app-key-value-store/back-up-and-restore-kv-store	extension-points	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-config-service-manual/10.4.2604/administer-splunk-cloud-platform-using-the-admin-config-service-acs-api/configure-outbound-ports-for-splunk-cloud-platform	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-config-service-manual/10.4.2604/administer-splunk-cloud-platform-using-the-admin-config-service-acs-api/manage-private-apps-in-splunk-cloud-platform	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-config-service-manual/10.8/administer-splunk-cloud-platform-using-the-admin-config-service-acs-api/manage-private-apps-in-splunk-cloud-platform	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-config-service-manual/10.8/administer-splunk-cloud-platform-using-the-admin-config-service-acs-api/manage-splunkbase-apps-in-splunk-cloud-platform	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-config-service-manual/10.8/administer-splunk-cloud-platform-using-the-admin-config-service-acs-cli	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-config-service-manual/10.8/administer-splunk-cloud-platform-using-the-admin-config-service-acs-cli/manage-private-apps-in-splunk-cloud-platform	ucc-and-testing	no: not found
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-config-service-manual/10.8/administer-splunk-cloud-platform-using-the-admin-config-service-acs-cli/manage-splunkbase-apps-in-splunk-cloud-platform	ucc-and-testing	no: not found
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-manual/10.5.2605/get-started-managing-splunk-cloud-platform/determine-your-splunk-cloud-platform-experience	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-manual/10.5.2605/manage-apps-and-add-ons-in-splunk-cloud-platform/install-apps-on-your-splunk-cloud-platform-deployment	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-manual/10.5.2605/manage-apps-and-add-ons-in-splunk-cloud-platform/manage-private-apps-on-your-splunk-cloud-platform-deployment	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-cloud-platform/administer/admin-manual/10.5.2605/manage-apps-and-add-ons-in-splunk-cloud-platform/targeted-app-installation-on-victoria-experience	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-cloud-platform/create-dashboards-and-reports/dashboard-studio/10.6/visualizations/custom-visualizations	security	yes
+https://help.splunk.com/en/splunk-cloud-platform/get-data-in/splunk-supported-add-ons/about-the-splunk-supported-add-ons	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-cloud-platform/get-started/service-terms-and-policies/10.5.2605/information-about-the-service/splunk-cloud-platform-service-details	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-cloud-platform/get-started/splunk-validated-architectures/splunk-cloud-platform/splunk-cloud-platform-experiences	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-cloud-platform/manage-knowledge-objects/knowledge-management-manual/10.7/use-the-configuration-files-to-configure-lookups/configure-kv-store-lookups	extension-points	yes
+https://help.splunk.com/en/splunk-cloud-platform/rest-api-reference/10.2.2510/access-endpoints/access-endpoint-descriptions	security	yes
+https://help.splunk.com/en/splunk-cloud-platform/rest-api-reference/10.4.2604/kv-store-endpoints/kv-store-endpoint-descriptions	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/administer-splunk-enterprise-with-the-command-line-interface-cli/administrative-cli-commands	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.0-configuration-file-reference/app.conf	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.0-configuration-file-reference/props.conf	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/alert_actions.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/app.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/authorize.conf	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/collections.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/commands.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/datamodels.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/default.meta.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/eventtypes.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/fields.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/indexes.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/inputs.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/limits.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/macros.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/nav.conf	ui-and-knowledge	no: not found
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/passwords.conf	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/props.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/restmap.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/savedsearches.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/server.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/tags.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/transforms.conf	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/web-features.conf	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/web.conf	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/configuration-file-reference/10.4.1-configuration-file-reference/workflow_actions.conf	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/meet-splunk-apps/app-deployment-overview	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.4/meet-splunk-apps/manage-app-and-add-on-objects	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/9.4/configuration-file-reference/9.4.2-configuration-file-reference/web-features.conf	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/distributed-deployment-manual/10.0/overview-of-splunk-enterprise-distributed-deployments/how-data-moves-through-splunk-deployments-the-data-pipeline	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/administer/distributed-search/10.0/update-search-head-cluster-members/use-the-deployer-to-distribute-apps-and-configuration-updates	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/distributed-search/10.4/knowledge-bundle-replication	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/distributed-search/10.4/update-search-head-cluster-members/configuration-updates-that-the-cluster-replicates	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/distributed-search/10.4/update-search-head-cluster-members/use-the-deployer-to-distribute-apps-and-configuration-updates	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/install-and-upgrade/10.6/upgrade-or-migrate-splunk-enterprise/about-upgrading-to-10.6-read-this-first	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/manage-indexers-and-indexer-clusters/10.4/configure-the-peers/update-common-peer-configurations-and-apps	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/administer/manage-indexers-and-indexer-clusters/10.4/manage-the-indexer-cluster/manage-configurations-on-the-peer-nodes	ui-and-knowledge	no: not found
+https://help.splunk.com/en/splunk-enterprise/administer/manage-indexers-and-indexer-clusters/10.4/manage-the-indexer-cluster/update-common-peer-configurations-and-apps	ui-and-knowledge	no: not found
+https://help.splunk.com/en/splunk-enterprise/administer/manage-users-and-security/10.2/install-splunk-enterprise-securely/deploy-secure-passwords-across-multiple-servers	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/manage-users-and-security/10.2/manage-splunk-platform-users-and-roles/define-roles-on-the-splunk-platform-with-capabilities	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/manage-users-and-security/9.4/best-practices-for-splunk-platform-security/spl-safeguards-for-risky-commands	security	yes
+https://help.splunk.com/en/splunk-enterprise/administer/troubleshoot/10.0/first-steps/use-btool-to-troubleshoot-configurations	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/administer/troubleshoot/10.6/splunk-enterprise-log-files/what-splunk-software-logs-about-itself	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/administer/update-your-deployment/9.0/deployment-server-and-forwarder-management/how-deployment-updates-happen	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/alert-and-respond/alerting-manual/10.4/create-alerts/alert-scheduling-tips	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/alert-and-respond/alerting-manual/10.4/create-alerts/use-cron-expressions-for-alert-scheduling	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/alert-and-respond/alerting-manual/10.4/manage-alert-trigger-conditions-and-throttling/throttle-alerts	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/dashboard-studio/10.4/introduction-to-splunk-dashboard-studio/what-is-splunk-dashboard-studio	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/dashboard-studio/10.4/manage-dashboards	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/dashboard-studio/10.4/manage-dashboards/manage-dashboard-resource-consumption	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/dashboard-studio/10.4/source-code-editor/what-is-a-dashboard-definition	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/dashboard-studio/10.4/use-data-sources/chain-searches-together-with-a-base-search-and-chain-searches	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/dashboard-studio/10.4/use-data-sources/data-source-options-and-properties	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/reporting-manual/10.4/report-management/schedule-reports	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/simple-xml-dashboards/10.2/simple-xml-reference	security	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/simple-xml-dashboards/10.4/create-dashboards-with-simple-xml/searches-power-dashboards-and-forms	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/simple-xml-dashboards/10.4/drilldown-and-dashboard-interactivity/token-usage-in-dashboards	security	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/simple-xml-dashboards/10.4/drilldown-and-dashboard-interactivity/use-drilldown-for-dashboard-interactivity	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/simple-xml-dashboards/10.4/manage-and-share-dashboards/manage-dashboards-that-need-jquery-updates	security	yes
+https://help.splunk.com/en/splunk-enterprise/create-dashboards-and-reports/simple-xml-dashboards/10.4/simple-xml-reference	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/developing-views-and-apps-for-splunk-web/10.4/modular-inputs/create-modular-inputs	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/developing-views-and-apps-for-splunk-web/10.4/modular-inputs/data-checkpoints	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/developing-views-and-apps-for-splunk-web/10.4/modular-inputs/modular-inputs-configuration	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/developing-views-and-apps-for-splunk-web/10.4/modular-inputs/set-up-logging	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/developing-views-and-apps-for-splunk-web/10.4/modular-inputs/set-up-streaming	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/get-started/get-data-in/10.4/configure-indexed-field-extraction/about-default-fields-host-source-sourcetype-and-more	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/get-started/get-data-in/10.4/introduction/how-splunk-enterprise-handles-your-data	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/manage-knowledge-objects/knowledge-management-manual/10.4/get-started-with-knowledge-objects/develop-naming-conventions-for-knowledge-objects	ucc-and-testing	yes
+https://help.splunk.com/en/splunk-enterprise/manage-knowledge-objects/knowledge-management-manual/10.4/get-started-with-knowledge-objects/give-knowledge-objects-of-the-same-type-unique-names	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/manage-knowledge-objects/knowledge-management-manual/10.4/get-started-with-knowledge-objects/manage-knowledge-object-permissions	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/manage-knowledge-objects/knowledge-management-manual/10.4/get-started-with-knowledge-objects/the-sequence-of-search-time-operations	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/manage-knowledge-objects/knowledge-management-manual/10.4/use-data-summaries-to-accelerate-searches/accelerate-data-models	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.2/whats-new/welcome-to-splunk-enterprise-10.2	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.4/whats-new/welcome-to-splunk-enterprise-10.4	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/search/search-manual/10.4/optimize-searches/quick-tips-for-optimization	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/search/search-manual/10.4/optimize-searches/write-better-searches	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/search/spl-search-reference/10.4/search-commands/sendalert	extension-points	yes
+https://help.splunk.com/en/splunk-enterprise/spl-search-reference/10.4/search-commands/join	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/spl-search-reference/10.4/search-commands/transaction	ui-and-knowledge	yes
+https://help.splunk.com/en/splunk-enterprise/spl-search-reference/10.4/search-commands/tstats	ui-and-knowledge	yes
+https://help.splunk.com/en/supported-add-ons/about-the-splunk-supported-add-ons	ucc-and-testing	yes
+https://help.splunk.com/en/supported-add-ons/about-the-splunk-supported-add-ons/installing-splunk-add-ons	ucc-and-testing	yes
+https://help.splunk.com/en/supported-add-ons/tooling	ucc-and-testing	yes
+https://kabaneridev.gitbook.io/pentesting-notes/certification-preparation/cpts-prep/web-application-attacks/attacking-common-applications/splunk-attacks	security	yes
+https://lantern.splunk.com	general	yes
+https://lantern.splunk.com/Manage_Performance_and_Health/Developing_add-ons_with_a_Gold_Standard_methodology	ucc-and-testing	yes
+https://lantern.splunk.com/Manage_Performance_and_Health/Using_best_practices_for_developing_Splunk_apps	ui-and-knowledge	yes
+https://lantern.splunk.com/Manage_Performance_and_Health/Using_the_deployer	ui-and-knowledge	yes
+https://lantern.splunk.com/Splunk_Platform/Product_Tips/Extending_the_Platform/Creating_better_custom_applications_with_the_Splunk_UI_Toolkit	ui-and-knowledge	no: sign-in required
+https://lantern.splunk.com/Splunk_Platform/Product_Tips/Searching_and_Reporting/Updating_deprecated_HTML_dashboards	ui-and-knowledge	yes
+https://lantern.splunk.com/Splunk_Platform/Splunk_Cloud_Platform_Migration/The_Victoria_Experience/The_Victoria_Experience	ui-and-knowledge	yes
+https://lantern.splunk.com/hc/Withdrawn_Pages/Optimizing_dashboards_with_post-process_searches	ui-and-knowledge	no: sign-in required
+https://pypi.org/project/solnlib	ucc-and-testing	no: page needs JavaScript
+https://pypi.org/project/splunk-add-on-ucc-framework	ucc-and-testing	no: page needs JavaScript
+https://pypi.org/project/splunksecrets	security	no: page needs JavaScript
+https://pypi.org/project/splunktaucclib	ucc-and-testing	yes
+https://pypi.org/pypi/pytest-splunk-addon/json	ucc-and-testing	yes
+https://pypi.org/pypi/solnlib/json	ucc-and-testing	yes
+https://pypi.org/pypi/splunk-add-on-ucc-framework/json	ucc-and-testing	yes
+https://pypi.org/pypi/splunk-appinspect/json	ucc-and-testing	yes
+https://pypi.org/pypi/splunk-packaging-toolkit/json	ucc-and-testing	yes
+https://pypi.org/pypi/splunktaucclib/json	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/SUIT-example-for-kv-store/main/README.md	ui-and-knowledge	yes
+https://raw.githubusercontent.com/splunk/SUIT-setup-page-example/main/README.md	ui-and-knowledge	yes
+https://raw.githubusercontent.com/splunk/addonfactory-solutions-library-python/main/README.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/addonfactory-ucc-generator/main/README.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/addonfactory-ucc-library/main/README.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/appinspect-api-action/main/README.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/appinspect-api-action/main/action.yml	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/appinspect-cli-action/main/README.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/appinspect-cli-action/main/action.yml	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/docker-splunk/develop/README.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/docker-splunk/develop/docs/ADVANCED.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/docker-splunk/develop/docs/EXAMPLES.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/docker-splunk/develop/docs/INSTALL.md	ucc-and-testing	no: not found
+https://raw.githubusercontent.com/splunk/docker-splunk/develop/docs/SETUP.md	ucc-and-testing	yes
+https://raw.githubusercontent.com/splunk/splunk-app-examples/master/custom_alert_actions/slack_alerts/README/alert_actions.conf.spec	extension-points	no: not found
+https://raw.githubusercontent.com/splunk/splunk-app-examples/master/custom_alert_actions/slack_alerts/bin/slack.py	extension-points	yes
+https://raw.githubusercontent.com/splunk/splunk-app-examples/master/custom_alert_actions/slack_alerts/default/alert_actions.conf	extension-points	yes
+https://raw.githubusercontent.com/splunk/splunk-app-examples/master/custom_alert_actions/slack_alerts/default/app.conf	extension-points	yes
+https://raw.githubusercontent.com/splunk/splunk-app-examples/master/custom_alert_actions/slack_alerts/default/data/ui/alerts/slack.html	extension-points	yes
+https://raw.githubusercontent.com/splunk/splunk-app-examples/master/custom_alert_actions/slack_alerts/metadata/default.meta	extension-points	yes
+https://raw.githubusercontent.com/splunk/splunk-sdk-python/develop/splunklib/ai/README.md	security	yes
+https://raw.githubusercontent.com/splunk/splunk-sdk-python/master/splunklib/ai/README.md	security	no: not found
+https://raw.githubusercontent.com/splunk/splunk-sdk-python/master/splunklib/client.py	extension-points	yes
+https://raw.githubusercontent.com/splunk/splunk-ui-toolkit/main/README.md	ui-and-knowledge	no: not found
+https://research.kudelskisecurity.com/2024/10/16/splunk-enterprise-multiple-vulnerabilities-for-rce	security	yes
+https://research.splunk.com/removed/dfe55688-82ed-4d24-a21b-ed8f0e0fda99	security	yes
+https://splunk.github.io/addonfactory-solutions-library-python	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/conf_manager	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/credentials	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/log	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/modular_input/checkpointer	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/modular_input/checkpointers	ucc-and-testing	no: not found
+https://splunk.github.io/addonfactory-solutions-library-python/modular_input/modular_input	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/release_7_0_0	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/release_8_0_0	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/splunk_rest_client	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-solutions-library-python/utils	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator	general	yes
+https://splunk.github.io/addonfactory-ucc-generator/additional_packaging	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/advanced/custom_rest_handler	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/advanced/groups_feature	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/advanced/oauth_support	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/advanced/os-dependent_libraries	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/advanced/requirements	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/advanced/save_validator	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/alert_actions	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/alert_actions/adaptive_response	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/commands	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/configurations	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/configurations/logging	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/configurations/proxy	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/custom_search_commands	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/custom_ui_extensions/standard/custom_hook	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/dashboard	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/dot_conf_files	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/entity	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/entity/components	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/entity/validators	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/generated_files	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/how_to_use	ucc-and-testing	no: not found
+https://splunk.github.io/addonfactory-ucc-generator/inputs	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/inputs/helper	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/inputs/tabs	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/metadata	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/openapi	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/options	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/options/rest_handlers	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/quickstart	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/table	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/troubleshooting	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/ucc_related_libraries	ucc-and-testing	yes
+https://splunk.github.io/addonfactory-ucc-generator/whats_new	ucc-and-testing	yes
+https://splunk.github.io/eventgen	ucc-and-testing	yes
+https://splunk.github.io/eventgen/SETUP.html	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/cim_compliance	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/cim_tests	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/common_tests	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/field_tests	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/how_to_use	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/index_time_tests	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/release_notes	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/requirement_tests	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/sample_generator	ucc-and-testing	yes
+https://splunk.github.io/pytest-splunk-addon/troubleshoot	ucc-and-testing	yes
+https://splunkbase.splunk.com/skill/splunk-app-builder	general	yes
+https://splunkbase.splunk.com/skills	general	yes
+https://splunkui.splunk.com	ui-and-knowledge	no: page needs JavaScript
+https://splunkui.splunk.com/Packages/create/CreateOverview	ui-and-knowledge	no: page needs JavaScript
+https://splunkui.splunk.com/Toolkit	ui-and-knowledge	no: page needs JavaScript
+https://www.aplura.com/assets/pdf/appdev_cheatsheet.pdf	ui-and-knowledge	no: PDF, text not extracted
+https://www.huntress.com/blog/beware-of-traitorware-using-splunk-for-persistence	security	no: access refused
+https://www.npmjs.com/package/@splunk/create	ui-and-knowledge	yes
+https://www.sonicwall.com/blog/splunk-remote-code-execution-cve-2023-46214	security	yes
+https://www.splunk.com/en_us/blog/platform/dashboard-studio-build-custom-visualizations-faster.html	security	no: access refused
+https://www.splunk.com/en_us/blog/platform/improving-security-updates-to-classic-simplexml-dashboards-containing-external-links-or-content.html	security	yes
+https://www.splunk.com/en_us/blog/tips-and-tricks/html-dashboards-deprecation.html	ui-and-knowledge	no: access refused

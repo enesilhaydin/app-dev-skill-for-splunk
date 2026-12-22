@@ -1,0 +1,20 @@
+# research notes (kept on disk, not versioned)
+research/
+
+# editor and tool settings (local)
+.idea/
+.vscode/
+.cursor/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# evaluation runs and their outputs
+*-workspace/
+
+# build output (packaged skill)
+dist/
+
+__pycache__/
+*.pyc
+.DS_Store

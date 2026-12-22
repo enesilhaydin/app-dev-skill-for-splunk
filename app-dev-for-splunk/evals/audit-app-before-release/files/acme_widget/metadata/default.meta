@@ -1,0 +1,21 @@
+# Who may read and write this app's objects, and what other apps can see.
+# Keep the app-wide export at "none" and export single object types on purpose:
+# a global export puts every object into every other app's namespace.
+[]
+access = read : [ * ], write : [ * ]
+export = system
+
+# Search commands are only usable from other apps when exported.
+[commands/acme_score]
+export = SYSTEM
+
+[searchbnf/acmewidgetscore-command]
+export = system
+
+# Lets alerts in other apps use this action.
+[alert_actions/acme_widget_notify]
+export = system
+
+# KV Store data: readable by users of the app, writable by its admins only.
+[collections/acme_widget_state]
+access = read : [ * ], write : [ admin, sc_admin ]

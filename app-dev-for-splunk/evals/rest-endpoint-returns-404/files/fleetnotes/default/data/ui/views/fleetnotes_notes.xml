@@ -1,0 +1,14 @@
+<dashboard version="1.1" script="fleetnotes.js">
+  <label>Fleet notes</label>
+  <row>
+    <panel>
+      <html>
+        <p id="fleetnotes-error"></p>
+        <ul id="fleetnotes-list"></ul>
+        <input type="text" id="fleetnotes-vehicle" placeholder="Vehicle"/>
+        <input type="text" id="fleetnotes-note" placeholder="Note"/>
+        <button id="fleetnotes-add" class="btn btn-primary">Add note</button>
+      </html>
+    </panel>
+  </row>
+</dashboard>

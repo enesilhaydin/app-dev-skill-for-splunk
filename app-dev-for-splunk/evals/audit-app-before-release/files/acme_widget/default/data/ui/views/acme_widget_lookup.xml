@@ -1,0 +1,6 @@
+<form>
+  <label>Widget lookup</label>
+  <fieldset><input type="text" token="q"><label>q</label></input></fieldset>
+  <row><panel id="my-panel"><html><p>$q|n$</p><iframe src="https://example.com"></iframe></html></panel></row>
+  <row><panel><table><search><query>index=main $q$ | head 5</query><earliest>-1h</earliest><latest>now</latest></search></table></panel></row>
+</form>

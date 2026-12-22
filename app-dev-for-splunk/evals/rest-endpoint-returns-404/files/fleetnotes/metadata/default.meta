@@ -1,0 +1,6 @@
+[]
+access = read : [ * ], write : [ admin, sc_admin ]
+export = none
+
+[collections/fleetnotes_notes]
+access = read : [ * ], write : [ admin, sc_admin ]

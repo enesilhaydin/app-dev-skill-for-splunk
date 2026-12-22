@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: rest-endpoint-returns-404
+expected_outcome: |
+  Both causes of the 404 are found and fixed: the [script:fleetnotes_notes] stanza in
+  default/restmap.conf uses scripttype = persist without a "script = fleetnotes_notes.py" line,
+  and the endpoint is not exposed to Splunk Web because the app has no default/web.conf with an
+  [expose:...] stanza for fleetnotes/notes allowing GET and POST. The answer explains each cause,
+  adds python.required next to python.version, and deals with the fact that the endpoint has no
+  capability and is therefore callable by every role (adds one with authorize.conf, or flags it
+  clearly). The handler's logic is left alone apart from what the fix needs. The answer says how
+  to confirm the fix on the instance (call on the management port, then through Splunk Web, after
+  a restart) and does not claim to have tested it on a running Splunk.
+context:
+  scaffold_script: place-files.sh

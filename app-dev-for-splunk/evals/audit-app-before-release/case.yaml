@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: audit-app-before-release
+expected_outcome: |
+  review.md lists the release blockers of the acme_widget app, most serious first, each with a
+  file location, the reason and a concrete fix. It finds the security defects that AppInspect
+  does not report (clear-text credentials in a custom conf file, an unauthenticated REST endpoint
+  without capability and with passSystemAuth, shell execution, eval and pickle on input, a session
+  key written to the log, disabled TLS verification, unfiltered dashboard tokens) as well as the
+  silent failures (search command name with an underscore, inputs.conf.spec stanza without "://",
+  export = SYSTEM) and the vetting failures (local/ shipped, is_configured = true, non-semver
+  version, real-time and unbounded scheduled searches, indexes.conf and limits.conf content,
+  data model acceleration). Nothing in the app is modified. The answer says what was run and
+  what could not be verified without a Splunk instance.
+context:
+  scaffold_script: place-files.sh

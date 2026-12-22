@@ -1,0 +1,4 @@
+<nav search_view="search">
+  <view name="acme_widget_overview" default="true" />
+  <view name="search" />
+</nav>

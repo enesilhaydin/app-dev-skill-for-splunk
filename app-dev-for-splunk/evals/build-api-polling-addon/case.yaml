@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: build-api-polling-addon
+expected_outcome: |
+  A ticketwatch/ app directory with a working modular input design: the scheme declared in
+  README/inputs.conf.spec as [<scheme>://<name>], a script in bin/ named after the scheme, both
+  Python version keys set, the bearer token read from storage/passwords at run time (never in a
+  conf file or in the code), a checkpoint that drives the "since" parameter, HTTPS with certificate
+  verification and a timeout, the input shipped disabled, a sourcetype with timestamp parsing,
+  metadata/default.meta with restricted write access and no local/ directory. The solution takes
+  into account that Splunk Enterprise 9.4 runs Python 3.9, so it does not depend on splunk-sdk 3.x
+  (which needs Python 3.13) without saying so. A package with a single top-level folder is built
+  or the exact command to build it is given. The answer says which checks were run, that nothing
+  was tested on a live instance, where the input should run on a search head cluster and on Cloud
+  Victoria, and what the user still has to do (token, index, enabling the input, AppInspect).
